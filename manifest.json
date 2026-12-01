@@ -1,0 +1,19 @@
+{
+  "name": "FocusMate \u2014 Student Productivity",
+  "short_name": "FocusMate",
+  "description": "Your study planner, notes and focus timer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff7f2",
+  "theme_color": "#fff1e9",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
